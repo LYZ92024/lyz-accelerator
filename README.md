@@ -2,7 +2,14 @@
 
 一个 **Windows 单文件、免登录、免安装、永久免费** 的本地链路优化 / 游戏与开发网络工具。用 C# WinForms 写成，界面全部自绘（深色风、无标准控件），编译出来就是一个 exe，双击即用。
 
-> 仓库名就叫「请大佬加强我的加速器」—— 欢迎直接改代码、提 PR，把它加强。
+> **本仓库就叫「请大佬加强我的加速器」** —— 欢迎直接改代码、开 Issue、提 PR，把它加强。
+> （GitHub 的仓库标识只支持英文，所以地址是 `lyz-accelerator`，中文名用作仓库简介、Release 和本 README 标题。）
+
+## 下载即用
+
+- 直接下编译好的成品：**[lyz-accelerator.exe](https://github.com/LYZ92024/lyz-accelerator/releases/latest/download/lyz-accelerator.exe)**（约 270 KB，双击即用，无需安装、无需登录）
+- 全部 Release：<https://github.com/LYZ92024/lyz-accelerator/releases>
+- 自己编译：双击 `build.bat`，或见下方「编译」
 
 ---
 
