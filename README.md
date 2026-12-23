@@ -8,6 +8,7 @@
 ## 下载即用
 
 - 直接下编译好的成品：**[lyz-accelerator.exe](https://github.com/LYZ92024/lyz-accelerator/releases/latest/download/lyz-accelerator.exe)**（约 270 KB，双击即用，无需安装、无需登录）
+- 或者下**源码 + exe + 图标**的打包：[lyz-accelerator-source-and-exe.zip](https://github.com/LYZ92024/lyz-accelerator/releases/latest/download/lyz-accelerator-source-and-exe.zip)（约 3.4 MB，解压即得全部源码、编译好的 exe 和图标，改完源码跑 `build.bat` 就能重编）
 - 全部 Release：<https://github.com/LYZ92024/lyz-accelerator/releases>
 - 自己编译：双击 `build.bat`，或见下方「编译」
 
@@ -44,6 +45,7 @@
 ## 下载即用
 
 仓库根目录的 `lyz加速器.exe` 就是编译好的成品（约 270 KB，Win10/11 64 位）。
+想自己改？直接用打包里的源码：`lyz-accelerator-source-and-exe.zip`（源码 + exe + 图标一体）。
 
 1. 双击运行，首次会弹 UAC（改 DNS / hosts / netsh 需要管理员权限）；
 2. 点中间「一键加速」，或点底部「加速 GitHub」做域名优选；
