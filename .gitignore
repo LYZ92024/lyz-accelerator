@@ -1,0 +1,10 @@
+*.log
+*.pdb
+*.user
+.vs/
+bin/
+obj/
+selftest.log
+dnstest.log
+acceltest.log
+ghtest.log
