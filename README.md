@@ -8,7 +8,7 @@
 ## 下载即用
 
 - 直接下编译好的成品：**[lyz-accelerator.exe](https://github.com/LYZ92024/lyz-accelerator/releases/latest/download/lyz-accelerator.exe)**（约 270 KB，双击即用，无需安装、无需登录）
-- 或者下**源码 + exe + 图标**的打包：[lyz-accelerator-source-and-exe.zip](https://github.com/LYZ92024/lyz-accelerator/releases/latest/download/lyz-accelerator-source-and-exe.zip)（约 3.4 MB，解压即得全部源码、编译好的 exe 和图标，改完源码跑 `build.bat` 就能重编）
+- 或者下**源码 + exe + 图标**的打包：[lyz-accelerator-source-and-exe.zip](https://github.com/LYZ92024/lyz-accelerator/releases/latest/download/lyz-accelerator-source-and-exe.zip)（约 1.1 MB，解压即得全部源码、编译好的 exe 和图标，改完源码跑 `build.bat` 就能重编）
 - 全部 Release：<https://github.com/LYZ92024/lyz-accelerator/releases>
 - 自己编译：双击 `build.bat`，或见下方「编译」
 
